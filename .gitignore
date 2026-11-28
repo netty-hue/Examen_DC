@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers du système
+.DS_Store
+Thumbs.db
+
+# Secrets Streamlit (jamais publics)
+.streamlit/secrets.toml
+.env
+
+# Réponses de formulaires (à ne pas publier)
+reponses*.csv
+reponses*.xlsx
